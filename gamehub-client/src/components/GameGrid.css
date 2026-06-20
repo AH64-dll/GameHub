@@ -1,0 +1,17 @@
+.game-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+.game-grid-error {
+  color: var(--error);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.game-grid-empty {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 2rem 0;
+}

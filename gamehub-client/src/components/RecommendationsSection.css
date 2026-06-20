@@ -1,0 +1,113 @@
+/* ── JSX uses these classes ──────────────────────────────────────────── */
+
+.recommendations {
+  margin-bottom: 1.5rem;
+}
+
+.recommendations-heading {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.75rem;
+}
+
+.recommendations-track {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.recommendations-item {
+  list-style: none;
+}
+
+/* ── LEGACY recs-* classes (kept for compatibility) ──────────────────── */
+
+.recs-section {
+  margin-bottom: 1.5rem;
+}
+
+.recs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.recs-title {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.recs-title-icon {
+  margin-right: 0.35rem;
+}
+
+.recs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.recs-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.recs-card-link:hover {
+  text-decoration: none;
+}
+
+.recs-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recs-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.recs-card-image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+}
+
+.recs-card-image-fallback {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.recs-card-info {
+  padding: 0.55rem;
+}
+
+.recs-card-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recs-card-rating {
+  font-size: 0.72rem;
+  color: var(--warning);
+  margin-top: 0.15rem;
+}

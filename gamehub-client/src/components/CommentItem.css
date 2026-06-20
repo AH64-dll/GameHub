@@ -1,0 +1,16 @@
+.comment-item { border-left: 2px solid var(--border); margin-bottom: 0.75rem; padding-left: 0.75rem; }
+.comment-item.comment-nested { margin-top: 0.5rem; }
+.comment-body { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; }
+.comment-meta { align-items: center; display: flex; gap: 0.5rem; margin-bottom: 0.35rem; }
+.comment-author { color: var(--accent); font-size: 0.85rem; font-weight: 600; }
+.comment-time { color: var(--text-secondary); font-size: 0.75rem; }
+.comment-content { color: var(--text-primary); font-size: 0.9rem; line-height: 1.4; margin-bottom: 0.5rem; white-space: pre-wrap; word-break: break-word; }
+.comment-actions { align-items: center; display: flex; gap: 0.75rem; }
+.comment-reply-btn, .comment-delete-btn { background: none; border: none; color: var(--text-secondary); cursor: pointer; font-size: 0.8rem; padding: 0.35rem 0.5rem; min-height: 44px; display: inline-flex; align-items: center; }
+.comment-reply-btn:hover, .comment-delete-btn:hover { color: var(--accent); }
+.reply-form { margin-top: 0.75rem; }
+.reply-form textarea { background: var(--bg-primary); border: 1px solid var(--border); border-radius: 6px; color: var(--text-primary); font-family: inherit; font-size: 0.85rem; padding: 0.5rem; resize: vertical; width: 100%; }
+.reply-form textarea:focus { border-color: var(--accent); outline: none; }
+.reply-form-actions { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+.reply-submit, .reply-cancel { background: var(--accent); border: none; border-radius: 6px; color: #fff; cursor: pointer; font-size: 0.8rem; padding: 0.5rem 0.75rem; min-height: 44px; display: inline-flex; align-items: center; }
+.reply-cancel { background: var(--border); color: var(--text-primary); }

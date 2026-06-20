@@ -1,0 +1,14 @@
+.create-post-page { padding: 2rem 0 3rem; }
+.create-post-container { margin: 0 auto; max-width: 640px; padding: 0 1.5rem; }
+.create-post-container h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+.create-post-form { display: flex; flex-direction: column; gap: 1rem; }
+.create-post-form .form-error { background: rgba(231,76,60,0.1); border: 1px solid var(--error); border-radius: 6px; color: var(--error); font-size: 0.85rem; padding: 0.5rem 0.75rem; }
+.create-post-form .form-field { display: flex; flex-direction: column; gap: 0.35rem; }
+.create-post-form label { color: var(--text-secondary); font-size: 0.85rem; font-weight: 600; }
+.create-post-form input, .create-post-form textarea, .create-post-form select { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; color: var(--text-primary); font-family: inherit; font-size: 0.9rem; padding: 0.6rem 0.75rem; }
+.create-post-form input:focus, .create-post-form textarea:focus, .create-post-form select:focus { border-color: var(--accent); outline: none; }
+.create-post-form textarea { resize: vertical; }
+.create-post-form select { cursor: pointer; }
+.create-post-form .form-hint { color: var(--text-secondary); font-size: 0.85rem; }
+.create-post-form .submit-btn { background: var(--accent); border: none; border-radius: 8px; color: #fff; cursor: pointer; font-size: 1rem; padding: 0.7rem 1.5rem; min-height: 44px; }
+.create-post-form .submit-btn:disabled { opacity: 0.6; }

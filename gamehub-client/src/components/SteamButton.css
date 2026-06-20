@@ -1,0 +1,26 @@
+.steam-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #1b2838, #2a475e);
+  color: #c7d5e0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  min-height: 44px;
+  font-family: inherit;
+}
+
+.steam-btn:hover {
+  background: linear-gradient(135deg, #2a475e, #3a6a8a);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(27, 40, 56, 0.5);
+}

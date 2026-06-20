@@ -1,0 +1,219 @@
+.profile-page {
+  padding-bottom: 3rem;
+}
+
+.profile-banner {
+  height: 200px;
+  background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, var(--accent-subtle) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.profile-header {
+  max-width: 720px;
+  margin: -60px auto 0;
+  padding: 0 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.profile-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.profile-avatar-wrapper {
+  position: relative;
+  margin-top: -60px;
+  margin-bottom: 0.75rem;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  max-width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--card-bg);
+  box-shadow: var(--shadow-md);
+}
+
+.profile-avatar-initial {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  border: 4px solid var(--card-bg);
+  box-shadow: var(--shadow-md);
+}
+
+.profile-name {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.profile-username {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.profile-friend-btn {
+  background: var(--gradient-primary);
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.profile-friend-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--glow-accent);
+}
+
+.profile-friend-btn--outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.profile-friend-btn--outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: none;
+  transform: none;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.profile-stat-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.5rem;
+  text-align: center;
+}
+
+.profile-stat-value {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.profile-stat-label {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+
+.profile-content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.profile-section-title {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.profile-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profile-empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--text-secondary);
+}
+
+.profile-empty-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+  opacity: 0.5;
+}
+
+.profile-empty-text {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .profile-banner {
+    height: 140px;
+  }
+
+  .profile-header {
+    padding: 0 1rem;
+  }
+
+  .profile-avatar,
+  .profile-avatar-initial {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-avatar-initial {
+    font-size: 1.8rem;
+  }
+
+  .profile-card {
+    padding: 1rem;
+  }
+
+  .profile-stats {
+    gap: 0.5rem;
+  }
+}
